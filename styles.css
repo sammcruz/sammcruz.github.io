@@ -207,6 +207,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 .event-date { color: var(--accent); font-weight: 600; font-size: 0.95rem; }
 .event h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
 .event-title { margin: 4px 0 0; color: var(--text); }
+.event-desc { margin: 8px 0 0; color: var(--text); font-size: 0.95rem; max-width: 70ch; }
 .event-meta { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
 .event-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 .pill {

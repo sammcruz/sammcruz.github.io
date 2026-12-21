@@ -59,6 +59,7 @@
     var body = el("div", "event-body");
     body.appendChild(el("h3", null, ev.event));
     if (ev.title) body.appendChild(el("p", "event-title", ev.title));
+    if (ev.description) body.appendChild(el("p", "event-desc", ev.description));
     var meta = [ev.role ? tr("role." + ev.role, ev.role) : "", ev.with && ev.with.length ? tr("ev.with", "with") + " " + ev.with.join(", ") : "", ev.mode === "online" ? tr("ev.online", "Online") : [ev.venue, (ev.venue && ev.city && ev.venue.indexOf(ev.city) !== -1) ? "" : ev.city, ev.country].filter(Boolean).join(", ")]
       .filter(Boolean).join(" · ");
     body.appendChild(el("p", "event-meta", meta));
