@@ -68,6 +68,7 @@
     if (links.event) row.appendChild(link(links.event, tr("ev.page", "Event page")));
     if (links.slides) row.appendChild(link(/^https?:/.test(links.slides) ? links.slides : base + links.slides, tr("ev.slides", "Slides"), true));
     if (links.resources) row.appendChild(link(/^https?:/.test(links.resources) ? links.resources : resBase + links.resources, tr("ev.resources", "Resources")));
+    if (links.video) row.appendChild(link(links.video, tr("ev.video", "Video"), true));
     if (links.recording) row.appendChild(link(links.recording, tr("ev.recording", "Recording")));
     if (row.children.length) body.appendChild(row);
     c.appendChild(body);
